@@ -1,0 +1,34 @@
+# Data
+/data/
+*.csv
+*.jsonl
+
+# Models
+/models/
+*.pt
+*.h5
+*.bin
+
+# Environment
+/venv/
+/env/
+__pycache__/
+*.egg-info/
+
+# Logs and temporary files
+/logs/
+*.log
+*.tmp
+
+# Jupyter Notebook specific
+.ipynb_checkpoints/
+
+# IDE specific
+.idea/
+.DS_Store
+homeWork
+saved_parsbert_model
+saved_parsbert_model_notebook
+label_encoder.pkl
+x.ipynb
+y.ipynb
